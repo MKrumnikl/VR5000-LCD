@@ -50,3 +50,6 @@ MCUDev Black STM32F407VET6 is connected with SPI TFT 320x480 with ILI9488 via J4
 More photos can be found in __/img__ directory.
 
 ![LCD Screen](<img/vr5000-1.jpg?raw=true "Screen1">)
+
+![LCD Screen](<img/vr5000_fw_v2.jpg?raw=true "New FW with bank/channel">)
+
